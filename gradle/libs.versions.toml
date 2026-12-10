@@ -1,6 +1,5 @@
 [versions]
 composeVectorize = "1.3.0"
-dependencyGraphGenerator = "0.8.0"
 fonament = "0.0.1-alpha07"
 jdk = "21"
 navigationComposeExtended = "1.6.2"
@@ -8,8 +7,6 @@ pigment = "0.7.0"
 sergiobelda-projectconfig = "2026.11.02"
 
 [libraries]
-dependencyGraphGenerator = { module = "com.vanniktech:gradle-dependency-graph-generator-plugin", version.ref = "dependencyGraphGenerator" }
-
 sergiobelda-composeVectorize-core = { module = "dev.sergiobelda.compose.vectorize:compose-vectorize-core", version.ref = "composeVectorize" }
 sergiobelda-fonament-preferences = { module = "dev.sergiobelda.fonament:fonament-preferences", version.ref = "fonament" }
 sergiobelda-fonament-preferencesDiKoin = { module = "dev.sergiobelda.fonament:fonament-preferences-di-koin", version.ref = "fonament" }
@@ -23,7 +20,6 @@ sergiobelda-pigment = { module = "dev.sergiobelda.pigment:pigment", version.ref 
 sergiobelda-projectconfig-convention = { module = "dev.sergiobelda.projectconfig.buildlogic:convention", version.ref = "sergiobelda-projectconfig" }
 
 [plugins]
-dependencyGraphGenerator = { id = "com.vanniktech.dependency.graph.generator", version.ref = "dependencyGraphGenerator" }
 sergiobelda-composeVectorize = { id = "dev.sergiobelda.compose.vectorize", version.ref = "composeVectorize" }
 
 sergiobelda-todometer-common-library-android = { id = "dev.sergiobelda.todometer.gradle.common.library.android" }

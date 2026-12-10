@@ -4,7 +4,6 @@ plugins {
     alias(deps.plugins.jetbrains.kotlin.multiplatform)
     alias(deps.plugins.sergiobelda.convention.lint)
     alias(libs.plugins.sergiobelda.todometer.common.library.android)
-    alias(libs.plugins.sergiobelda.todometer.dependencyGraphGenerator)
 }
 
 kotlin {

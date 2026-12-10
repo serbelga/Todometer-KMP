@@ -14,7 +14,6 @@ plugins {
     alias(deps.plugins.jetbrains.kotlin.jvm) apply false
     alias(deps.plugins.jetbrains.kotlin.multiplatform) apply false
     alias(deps.plugins.spotless) apply false
-    alias(libs.plugins.dependencyGraphGenerator) apply false
     alias(libs.plugins.sergiobelda.composeVectorize) apply false
 }
 

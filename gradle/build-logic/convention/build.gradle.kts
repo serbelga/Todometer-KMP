@@ -13,18 +13,12 @@ java {
 dependencies {
     implementation(deps.android.gradlePlugin)
     implementation(deps.jetbrains.kotlin.gradlePlugin)
-    implementation(libs.dependencyGraphGenerator)
     implementation(libs.sergiobelda.projectconfig.convention)
 }
 
 gradlePlugin {
     plugins {
         val conventionPluginsPath = "dev.sergiobelda.todometer.gradle.buildlogic.convention."
-        register("dependencyGraphGenerator") {
-            id = libs.plugins.sergiobelda.todometer.dependencyGraphGenerator.get().pluginId
-            implementationClass = conventionPluginsPath + "DependencyGraphGeneratorConventionPlugin"
-        }
-
         val conventionPluginsMultiplatformPath = conventionPluginsPath + "multiplatform."
 
         val conventionPluginsMultiplatformAndroidPath = conventionPluginsMultiplatformPath + "android."

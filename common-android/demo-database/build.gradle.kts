@@ -1,7 +1,6 @@
 plugins {
     alias(deps.plugins.android.library)
     alias(deps.plugins.sergiobelda.convention.lint)
-    alias(libs.plugins.sergiobelda.todometer.dependencyGraphGenerator)
 }
 
 android {

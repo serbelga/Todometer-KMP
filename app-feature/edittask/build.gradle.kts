@@ -7,7 +7,6 @@ plugins {
     alias(libs.plugins.sergiobelda.todometer.common.library.android)
     alias(libs.plugins.sergiobelda.todometer.common.ui)
     alias(libs.plugins.sergiobelda.todometer.common.uiToolingPreview)
-    alias(libs.plugins.sergiobelda.todometer.dependencyGraphGenerator)
 }
 
 kotlin {

@@ -4,7 +4,6 @@ plugins {
     alias(deps.plugins.jetbrains.compose)
     alias(deps.plugins.jetbrains.kotlin.composeCompiler)
     alias(deps.plugins.sergiobelda.convention.lint)
-    alias(libs.plugins.sergiobelda.todometer.dependencyGraphGenerator)
 }
 
 if (file("google-services.json").exists()) {
