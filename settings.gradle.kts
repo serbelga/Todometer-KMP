@@ -39,6 +39,7 @@ include(":app-common:ui")
 include(":app-common:ui-tooling")
 
 include(":app-feature:about")
+include(":app-feature:about:screenshot")
 include(":app-feature:addtask")
 include(":app-feature:addtasklist")
 include(":app-feature:edittask")
