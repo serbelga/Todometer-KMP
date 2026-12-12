@@ -57,7 +57,7 @@ import dev.sergiobelda.todometer.common.resources.open_source_licenses
 import dev.sergiobelda.todometer.common.resources.privacy_policy
 import org.jetbrains.compose.resources.stringResource
 
-internal data object AboutContent : FonamentContent<AboutUIState, NoContentState>() {
+data object AboutContent : FonamentContent<AboutUIState, NoContentState>() {
     @Composable
     override fun createContentState(uiState: AboutUIState): NoContentState = NoContentState
 
