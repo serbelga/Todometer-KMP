@@ -16,7 +16,6 @@
 
 package dev.sergiobelda.todometer.app.feature.about.ui
 
-import dev.sergiobelda.fonament.presentation.ui.FonamentContent
 import dev.sergiobelda.fonament.presentation.ui.FonamentUI
 import dev.sergiobelda.navigation.compose.extended.annotation.NavDestination
 
@@ -25,5 +24,5 @@ import dev.sergiobelda.navigation.compose.extended.annotation.NavDestination
     destinationId = "about",
 )
 data object AboutScreen : FonamentUI<AboutUIState>() {
-    override val content: FonamentContent<AboutUIState, *> = AboutContent
+    override val content = AboutContent
 }
