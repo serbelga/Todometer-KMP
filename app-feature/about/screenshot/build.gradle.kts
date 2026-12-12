@@ -1,7 +1,7 @@
 plugins {
     alias(deps.plugins.android.library)
+    alias(libs.plugins.android.compose.screenshot)
     alias(deps.plugins.sergiobelda.convention.lint)
-    alias(libs.plugins.screenshot)
     alias(deps.plugins.jetbrains.compose)
     alias(deps.plugins.jetbrains.kotlin.composeCompiler)
 }
@@ -31,6 +31,6 @@ dependencies {
 
     implementation(libs.sergiobelda.fonament.presentation)
 
-    screenshotTestImplementation(libs.screenshot.validation.api)
+    screenshotTestImplementation(libs.android.tools.screenshotValidationApi)
     screenshotTestImplementation(deps.jetbrains.compose.uiTooling)
 }

@@ -226,7 +226,7 @@ data class AddTaskContentState
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-internal fun rememberAddTaskContentState(
+fun rememberAddTaskContentState(
     snackbarHostState: SnackbarHostState = remember { SnackbarHostState() },
     topAppBarState: TopAppBarState = rememberTopAppBarState(),
     datePickerState: DatePickerState = rememberDatePickerState(),

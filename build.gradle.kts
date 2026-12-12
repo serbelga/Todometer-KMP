@@ -15,6 +15,7 @@ plugins {
     alias(deps.plugins.jetbrains.kotlin.multiplatform) apply false
     alias(deps.plugins.spotless) apply false
     alias(libs.plugins.sergiobelda.composeVectorize) apply false
+    alias(libs.plugins.android.compose.screenshot) apply false
 }
 
 buildscript {
