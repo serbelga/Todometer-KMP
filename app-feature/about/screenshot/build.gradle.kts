@@ -22,11 +22,9 @@ android {
 
 dependencies {
     implementation(projects.appFeature.about)
-
-    implementation(deps.jetbrains.compose.foundation)
-    implementation(deps.jetbrains.compose.ui)
-
+    implementation(projects.appCommon.ui)
     implementation(projects.appCommon.uiTooling)
+
     debugImplementation(deps.jetbrains.compose.uiTooling)
 
     implementation(libs.sergiobelda.fonament.presentation)

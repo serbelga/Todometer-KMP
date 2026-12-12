@@ -38,12 +38,9 @@ android {
 
 dependencies {
     implementation(projects.appFeature.addtask)
-
-    implementation(deps.jetbrains.compose.foundation)
-    implementation(deps.jetbrains.compose.material3)
-    implementation(deps.jetbrains.compose.ui)
-
+    implementation(projects.appCommon.ui)
     implementation(projects.appCommon.uiTooling)
+
     debugImplementation(deps.jetbrains.compose.uiTooling)
 
     implementation(libs.sergiobelda.fonament.presentation)
