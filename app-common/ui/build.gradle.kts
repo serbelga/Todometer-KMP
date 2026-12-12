@@ -24,7 +24,6 @@ kotlin {
         }
         commonTest.dependencies {
             implementation(deps.jetbrains.kotlinx.coroutines.test)
-            implementation(deps.mockk.common)
             implementation(kotlin("test"))
         }
         jvmMain.dependencies {
