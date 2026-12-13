@@ -19,6 +19,15 @@ dependencies {
 gradlePlugin {
     plugins {
         val conventionPluginsPath = "dev.sergiobelda.todometer.gradle.buildlogic.convention."
+
+        val conventionPluginsAndroidPath = conventionPluginsPath + "android."
+
+        val conventionPluginsAndroidToolsPath = conventionPluginsAndroidPath + "tools."
+        register("androidToolsScreenshot") {
+            id = libs.plugins.sergiobelda.todometer.android.tools.screenshot.get().pluginId
+            implementationClass = conventionPluginsAndroidToolsPath + "AndroidToolsScreenshotConventionPlugin"
+        }
+
         val conventionPluginsMultiplatformPath = conventionPluginsPath + "multiplatform."
 
         val conventionPluginsMultiplatformAndroidPath = conventionPluginsMultiplatformPath + "android."
