@@ -15,7 +15,7 @@
  */
 
 plugins {
-    alias(deps.plugins.android.library)
+    alias(libs.plugins.sergiobelda.todometer.android.tools.screenshot)
     alias(libs.plugins.android.compose.screenshot)
     alias(deps.plugins.sergiobelda.convention.lint)
     alias(deps.plugins.jetbrains.compose)
@@ -24,16 +24,10 @@ plugins {
 
 android {
     namespace = "dev.sergiobelda.todometer.app.feature.addtasklist.screenshot"
-    compileSdk = deps.versions.android.compileSdk.get().toInt()
-    defaultConfig {
-        minSdk = deps.versions.android.minSdk.get().toInt()
-    }
 
     kotlin {
         jvmToolchain(libs.versions.jdk.get().toInt())
     }
-
-    experimentalProperties["android.experimental.enableScreenshotTest"] = true
 }
 
 dependencies {

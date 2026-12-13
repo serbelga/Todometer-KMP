@@ -27,6 +27,8 @@ android-compose-screenshot = { id = "com.android.compose.screenshot", version.re
 
 sergiobelda-composeVectorize = { id = "dev.sergiobelda.compose.vectorize", version.ref = "composeVectorize" }
 
+sergiobelda-todometer-android-tools-screenshot = { id = "dev.sergiobelda.todometer.gradle.android.tools.screenshot" }
+
 sergiobelda-todometer-common-library-android = { id = "dev.sergiobelda.todometer.gradle.common.library.android" }
 sergiobelda-todometer-common-ui = { id = "dev.sergiobelda.todometer.gradle.common.ui" }
 sergiobelda-todometer-common-uiToolingPreview = { id = "dev.sergiobelda.todometer.gradle.common.ui.tooling.preview" }
