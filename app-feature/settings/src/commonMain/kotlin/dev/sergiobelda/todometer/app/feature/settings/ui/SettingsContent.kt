@@ -70,7 +70,7 @@ import dev.sergiobelda.todometer.common.resources.settings
 import dev.sergiobelda.todometer.common.resources.theme
 import org.jetbrains.compose.resources.stringResource
 
-internal data object SettingsContent : FonamentContent<SettingsUIState, NoContentState>() {
+data object SettingsContent : FonamentContent<SettingsUIState, NoContentState>() {
     @Composable
     override fun createContentState(uiState: SettingsUIState): NoContentState = NoContentState
 

@@ -17,6 +17,7 @@
 package dev.sergiobelda.todometer.app.feature.about.ui
 
 import android.content.Context
+import android.content.pm.PackageInfo
 import android.content.pm.PackageManager
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
@@ -29,8 +30,8 @@ internal actual fun appVersionName(): String? {
 
 private fun Context.getVersionName(): String? =
     try {
-        val packageInfo = packageManager.getPackageInfo(packageName, 0)
-        packageInfo.versionName
+        val packageInfo: PackageInfo? = packageManager.getPackageInfo(packageName, 0)
+        packageInfo?.versionName
     } catch (_: PackageManager.NameNotFoundException) {
         null
     }
