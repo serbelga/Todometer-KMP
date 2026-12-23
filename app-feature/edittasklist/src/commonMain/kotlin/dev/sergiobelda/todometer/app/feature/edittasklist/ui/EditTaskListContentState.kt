@@ -58,7 +58,7 @@ data class EditTaskListContentState
     }
 
 @Composable
-internal fun rememberEditTaskListContentState(taskListName: String): EditTaskListContentState =
+fun rememberEditTaskListContentState(taskListName: String): EditTaskListContentState =
     rememberSaveable(
         inputs = arrayOf(taskListName),
         saver = EditTaskListContentState.saver(),

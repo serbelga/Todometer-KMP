@@ -165,7 +165,7 @@ data class EditTaskContentState
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-internal fun rememberEditTaskContentState(task: Task?): EditTaskContentState {
+fun rememberEditTaskContentState(task: Task?): EditTaskContentState {
     val datePickerState = task?.let { rememberDatePickerState(it.dueDate) }
     val timePickerState =
         task?.let {

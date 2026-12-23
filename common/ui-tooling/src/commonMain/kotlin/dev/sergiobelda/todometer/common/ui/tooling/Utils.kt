@@ -21,9 +21,7 @@ import kotlinx.datetime.TimeZone
 import kotlinx.datetime.minus
 import kotlinx.datetime.plus
 import kotlin.time.Clock
-import kotlin.time.ExperimentalTime
 
-@OptIn(ExperimentalTime::class)
 fun getTomorrowEpochMilliseconds(): Long {
     val now = Clock.System.now()
     val systemTZ = TimeZone.currentSystemDefault()
@@ -31,7 +29,6 @@ fun getTomorrowEpochMilliseconds(): Long {
     return tomorrow.toEpochMilliseconds()
 }
 
-@OptIn(ExperimentalTime::class)
 fun getYesterdayEpochMilliseconds(): Long {
     val now = Clock.System.now()
     val systemTZ = TimeZone.currentSystemDefault()

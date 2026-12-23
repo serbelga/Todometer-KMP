@@ -67,9 +67,7 @@ data class AddTaskListContentState
     }
 
 @Composable
-internal fun rememberAddTaskListContentState(
-    snackbarHostState: SnackbarHostState = remember { SnackbarHostState() },
-): AddTaskListContentState =
+fun rememberAddTaskListContentState(snackbarHostState: SnackbarHostState = remember { SnackbarHostState() }): AddTaskListContentState =
     rememberSaveable(
         saver =
             AddTaskListContentState.saver(

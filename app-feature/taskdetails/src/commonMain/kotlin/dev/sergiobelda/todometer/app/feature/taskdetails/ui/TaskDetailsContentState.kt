@@ -39,7 +39,7 @@ data class TaskDetailsContentState
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-internal fun rememberTaskDetailsContentState(lazyListState: LazyListState = rememberLazyListState()): TaskDetailsContentState =
+fun rememberTaskDetailsContentState(lazyListState: LazyListState = rememberLazyListState()): TaskDetailsContentState =
     remember {
         TaskDetailsContentState(
             lazyListState = lazyListState,

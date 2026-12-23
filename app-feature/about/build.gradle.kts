@@ -6,7 +6,6 @@ plugins {
     alias(deps.plugins.sergiobelda.convention.lint)
     alias(libs.plugins.sergiobelda.todometer.common.library.android)
     alias(libs.plugins.sergiobelda.todometer.common.ui)
-    alias(libs.plugins.sergiobelda.todometer.common.uiToolingPreview)
 }
 
 kotlin {
@@ -20,7 +19,6 @@ kotlin {
     sourceSets {
         commonMain.dependencies {
             implementation(projects.appCommon.ui)
-            implementation(projects.appCommon.uiTooling)
         }
 
         all {
