@@ -33,8 +33,6 @@ import dev.sergiobelda.todometer.common.domain.model.Task
 import dev.sergiobelda.todometer.common.domain.model.TaskChecklistItem
 import dev.sergiobelda.todometer.common.domain.model.TaskChecklistItemState
 import dev.sergiobelda.todometer.common.domain.model.TaskState
-import dev.sergiobelda.todometer.common.ui.tooling.getTomorrowEpochMilliseconds
-import dev.sergiobelda.todometer.common.ui.tooling.getYesterdayEpochMilliseconds
 import kotlinx.collections.immutable.persistentListOf
 
 class TaskDetailsContentScreenshotTest {
@@ -82,7 +80,7 @@ class TaskDetailsContentScreenshotTest {
                             title = LoremIpsum(30).values.first(),
                             isPinned = true,
                             tag = Tag.UNSPECIFIED,
-                            dueDate = getYesterdayEpochMilliseconds(),
+                            dueDate = FIXED_DUE_DATE,
                             description = "",
                         ),
                 ),
@@ -91,13 +89,15 @@ class TaskDetailsContentScreenshotTest {
     }
 }
 
+private const val FIXED_DUE_DATE = 1735689600000L
+
 private val taskSample =
     Task(
         id = "0",
         title = "Task title",
         description = LoremIpsum().values.first(),
         tag = Tag.BLUE,
-        dueDate = getTomorrowEpochMilliseconds(),
+        dueDate = FIXED_DUE_DATE,
         state = TaskState.DOING,
         taskListId = "0",
         isPinned = false,

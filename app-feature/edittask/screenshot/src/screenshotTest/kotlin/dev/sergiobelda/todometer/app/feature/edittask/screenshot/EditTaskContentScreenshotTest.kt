@@ -31,7 +31,6 @@ import dev.sergiobelda.todometer.app.feature.edittask.ui.rememberEditTaskContent
 import dev.sergiobelda.todometer.common.domain.model.Tag
 import dev.sergiobelda.todometer.common.domain.model.Task
 import dev.sergiobelda.todometer.common.domain.model.TaskState
-import dev.sergiobelda.todometer.common.ui.tooling.getTomorrowEpochMilliseconds
 
 class EditTaskContentScreenshotTest {
     @PreviewTest
@@ -95,13 +94,15 @@ class EditTaskContentScreenshotTest {
     }
 }
 
+private const val FIXED_DUE_DATE = 1735689600000L
+
 private val taskSample =
     Task(
         id = "0",
         title = "Task title",
         description = LoremIpsum().values.first(),
         tag = Tag.BLUE,
-        dueDate = getTomorrowEpochMilliseconds(),
+        dueDate = FIXED_DUE_DATE,
         state = TaskState.DOING,
         taskListId = "0",
         isPinned = false,

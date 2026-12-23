@@ -32,6 +32,8 @@ jobs:
       run: ./gradlew spotlessCheck
     - name: Run Unit tests
       run: ./gradlew testDebugUnitTest
+    - name: Run Screenshot tests
+      run: ./gradlew validateDebugScreenshotTest
     - name: Build app:android
       run:  ./gradlew app:android:assembleProdDebug
     - name: Build wearapp:wearos
