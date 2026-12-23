@@ -33,64 +33,66 @@ import dev.sergiobelda.todometer.common.domain.model.Task
 import dev.sergiobelda.todometer.common.domain.model.TaskState
 import dev.sergiobelda.todometer.common.ui.tooling.getTomorrowEpochMilliseconds
 
-@PreviewTest
-@PreviewLocales
-@PreviewLightDark
-@PreviewLandscape
-@Composable
-@PreviewWrapper(TodometerAppPreviewWrapper::class)
-fun EditTaskContentPreview() {
-    EditTaskContent(
-        uiState =
-            EditTaskUIState(
-                task = taskSample,
-            ),
-        contentState =
-            rememberEditTaskContentState(
-                taskSample,
-            ),
-    )
-}
-
-@PreviewTest
-@Preview
-@Composable
-@PreviewWrapper(TodometerAppPreviewWrapper::class)
-fun EditTaskLoadingPreview() {
-    EditTaskContent(
-        uiState =
-            EditTaskUIState(
-                isLoading = true,
-            ),
-        contentState =
-            rememberEditTaskContentState(
-                taskSample,
-            ),
-    )
-}
-
-@PreviewTest
-@Preview
-@Composable
-@PreviewWrapper(TodometerAppPreviewWrapper::class)
-fun EditTaskDeltaPreview() {
-    val taskDelta =
-        taskSample.copy(
-            title = "",
-            tag = Tag.UNSPECIFIED,
-            dueDate = null,
-            description = null,
+class EditTaskContentScreenshotTest {
+    @PreviewTest
+    @PreviewLocales
+    @PreviewLightDark
+    @PreviewLandscape
+    @Composable
+    @PreviewWrapper(TodometerAppPreviewWrapper::class)
+    fun EditTaskContentPreview() {
+        EditTaskContent(
+            uiState =
+                EditTaskUIState(
+                    task = taskSample,
+                ),
+            contentState =
+                rememberEditTaskContentState(
+                    taskSample,
+                ),
         )
-    EditTaskContent(
-        uiState =
-            EditTaskUIState(
-                task = taskDelta,
-            ),
-        contentState =
-            rememberEditTaskContentState(
-                taskDelta,
-            ),
-    )
+    }
+
+    @PreviewTest
+    @Preview
+    @Composable
+    @PreviewWrapper(TodometerAppPreviewWrapper::class)
+    fun EditTaskLoadingPreview() {
+        EditTaskContent(
+            uiState =
+                EditTaskUIState(
+                    isLoading = true,
+                ),
+            contentState =
+                rememberEditTaskContentState(
+                    taskSample,
+                ),
+        )
+    }
+
+    @PreviewTest
+    @Preview
+    @Composable
+    @PreviewWrapper(TodometerAppPreviewWrapper::class)
+    fun EditTaskDeltaPreview() {
+        val taskDelta =
+            taskSample.copy(
+                title = "",
+                tag = Tag.UNSPECIFIED,
+                dueDate = null,
+                description = null,
+            )
+        EditTaskContent(
+            uiState =
+                EditTaskUIState(
+                    task = taskDelta,
+                ),
+            contentState =
+                rememberEditTaskContentState(
+                    taskDelta,
+                ),
+        )
+    }
 }
 
 private val taskSample =

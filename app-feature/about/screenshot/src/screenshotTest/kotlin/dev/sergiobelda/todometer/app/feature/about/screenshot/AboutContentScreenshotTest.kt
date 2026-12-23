@@ -1,5 +1,5 @@
 /*
- * Copyright 2025 Sergio Belda
+ * Copyright 2026 Sergio Belda
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -14,28 +14,30 @@
  * limitations under the License.
  */
 
-package dev.sergiobelda.todometer.app.feature.addtasklist.screenshot
+package dev.sergiobelda.todometer.app.feature.about.screenshot
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.PreviewWrapper
 import com.android.tools.screenshot.PreviewTest
+import dev.sergiobelda.fonament.presentation.ui.NoContentState
 import dev.sergiobelda.todometer.app.common.ui.tooling.preview.PreviewLandscape
 import dev.sergiobelda.todometer.app.common.ui.tooling.preview.PreviewLightDark
 import dev.sergiobelda.todometer.app.common.ui.tooling.preview.PreviewLocales
 import dev.sergiobelda.todometer.app.common.ui.tooling.preview.TodometerAppPreviewWrapper
-import dev.sergiobelda.todometer.app.feature.addtasklist.ui.AddTaskListContent
-import dev.sergiobelda.todometer.app.feature.addtasklist.ui.AddTaskListUIState
-import dev.sergiobelda.todometer.app.feature.addtasklist.ui.rememberAddTaskListContentState
+import dev.sergiobelda.todometer.app.feature.about.ui.AboutContent
+import dev.sergiobelda.todometer.app.feature.about.ui.AboutUIState
 
-@PreviewTest
-@PreviewLocales
-@PreviewLightDark
-@PreviewLandscape
-@Composable
-@PreviewWrapper(TodometerAppPreviewWrapper::class)
-fun AddTaskListContentPreview() {
-    AddTaskListContent(
-        uiState = AddTaskListUIState(),
-        contentState = rememberAddTaskListContentState(),
-    )
+class AboutContentScreenshotTest {
+    @PreviewTest
+    @PreviewLocales
+    @PreviewLightDark
+    @PreviewLandscape
+    @PreviewWrapper(TodometerAppPreviewWrapper::class)
+    @Composable
+    fun AboutContentPreview() {
+        AboutContent(
+            uiState = AboutUIState,
+            contentState = NoContentState,
+        )
+    }
 }

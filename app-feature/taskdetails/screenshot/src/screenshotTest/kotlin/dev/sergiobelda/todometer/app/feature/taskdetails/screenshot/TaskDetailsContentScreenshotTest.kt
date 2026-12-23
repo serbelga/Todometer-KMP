@@ -37,56 +37,58 @@ import dev.sergiobelda.todometer.common.ui.tooling.getTomorrowEpochMilliseconds
 import dev.sergiobelda.todometer.common.ui.tooling.getYesterdayEpochMilliseconds
 import kotlinx.collections.immutable.persistentListOf
 
-@PreviewTest
-@PreviewLocales
-@PreviewLightDark
-@PreviewLandscape
-@Composable
-@PreviewWrapper(TodometerAppPreviewWrapper::class)
-fun TaskDetailsContentPreview() {
-    TaskDetailsContent(
-        uiState =
-            TaskDetailsUIState(
-                task = taskSample,
-                taskChecklistItems = taskChecklistItemsSample,
-            ),
-        contentState = rememberTaskDetailsContentState(),
-    )
-}
+class TaskDetailsContentScreenshotTest {
+    @PreviewTest
+    @PreviewLocales
+    @PreviewLightDark
+    @PreviewLandscape
+    @Composable
+    @PreviewWrapper(TodometerAppPreviewWrapper::class)
+    fun TaskDetailsContentPreview() {
+        TaskDetailsContent(
+            uiState =
+                TaskDetailsUIState(
+                    task = taskSample,
+                    taskChecklistItems = taskChecklistItemsSample,
+                ),
+            contentState = rememberTaskDetailsContentState(),
+        )
+    }
 
-@PreviewTest
-@Preview
-@Composable
-@PreviewWrapper(TodometerAppPreviewWrapper::class)
-fun TaskDetailsLoadingPreview() {
-    TaskDetailsContent(
-        uiState =
-            TaskDetailsUIState(
-                isLoadingTask = true,
-            ),
-        contentState = rememberTaskDetailsContentState(),
-    )
-}
+    @PreviewTest
+    @Preview
+    @Composable
+    @PreviewWrapper(TodometerAppPreviewWrapper::class)
+    fun TaskDetailsLoadingPreview() {
+        TaskDetailsContent(
+            uiState =
+                TaskDetailsUIState(
+                    isLoadingTask = true,
+                ),
+            contentState = rememberTaskDetailsContentState(),
+        )
+    }
 
-@PreviewTest
-@Preview
-@Composable
-@PreviewWrapper(TodometerAppPreviewWrapper::class)
-fun TaskDetailsDeltaPreview() {
-    TaskDetailsContent(
-        uiState =
-            TaskDetailsUIState(
-                task =
-                    taskSample.copy(
-                        title = LoremIpsum(30).values.first(),
-                        isPinned = true,
-                        tag = Tag.UNSPECIFIED,
-                        dueDate = getYesterdayEpochMilliseconds(),
-                        description = "",
-                    ),
-            ),
-        contentState = rememberTaskDetailsContentState(),
-    )
+    @PreviewTest
+    @Preview
+    @Composable
+    @PreviewWrapper(TodometerAppPreviewWrapper::class)
+    fun TaskDetailsDeltaPreview() {
+        TaskDetailsContent(
+            uiState =
+                TaskDetailsUIState(
+                    task =
+                        taskSample.copy(
+                            title = LoremIpsum(30).values.first(),
+                            isPinned = true,
+                            tag = Tag.UNSPECIFIED,
+                            dueDate = getYesterdayEpochMilliseconds(),
+                            description = "",
+                        ),
+                ),
+            contentState = rememberTaskDetailsContentState(),
+        )
+    }
 }
 
 private val taskSample =

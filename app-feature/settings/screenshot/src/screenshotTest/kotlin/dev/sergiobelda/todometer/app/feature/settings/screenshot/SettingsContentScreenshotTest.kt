@@ -31,33 +31,35 @@ import dev.sergiobelda.todometer.app.feature.settings.ui.SettingsContent
 import dev.sergiobelda.todometer.app.feature.settings.ui.SettingsUIState
 import dev.sergiobelda.todometer.common.domain.preference.AppTheme
 
-@PreviewTest
-@PreviewLocales
-@PreviewLightDark
-@PreviewLandscape
-@Composable
-@PreviewWrapper(TodometerAppPreviewWrapper::class)
-fun SettingsContentPreview() {
-    SettingsContent(
-        uiState = SettingsUIState(),
-        contentState = NoContentState,
-    )
+class SettingsContentScreenshotTest {
+    @PreviewTest
+    @PreviewLocales
+    @PreviewLightDark
+    @PreviewLandscape
+    @Composable
+    @PreviewWrapper(TodometerAppPreviewWrapper::class)
+    fun SettingsContentPreview() {
+        SettingsContent(
+            uiState = SettingsUIState(),
+            contentState = NoContentState,
+        )
+    }
+
+    @PreviewTest
+    @Preview
+    @Composable
+    @PreviewWrapper(TodometerAppPreviewWrapper::class)
+    fun SettingsContentSelectionPreview(
+        @PreviewParameter(AppThemeProvider::class) appTheme: AppTheme,
+    ) {
+        SettingsContent(
+            uiState =
+                SettingsUIState(
+                    appTheme = appTheme,
+                ),
+            contentState = NoContentState,
+        )
+    }
 }
 
 class AppThemeProvider : CollectionPreviewParameterProvider<AppTheme>(AppTheme.entries)
-
-@PreviewTest
-@Preview
-@Composable
-@PreviewWrapper(TodometerAppPreviewWrapper::class)
-fun SettingsContentSelectionPreview(
-    @PreviewParameter(AppThemeProvider::class) appTheme: AppTheme,
-) {
-    SettingsContent(
-        uiState =
-            SettingsUIState(
-                appTheme = appTheme,
-            ),
-        contentState = NoContentState,
-    )
-}

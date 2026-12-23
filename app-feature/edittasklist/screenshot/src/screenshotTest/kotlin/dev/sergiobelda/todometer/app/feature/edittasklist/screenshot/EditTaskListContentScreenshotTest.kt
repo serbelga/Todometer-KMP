@@ -29,40 +29,42 @@ import dev.sergiobelda.todometer.app.feature.edittasklist.ui.EditTaskListUIState
 import dev.sergiobelda.todometer.app.feature.edittasklist.ui.rememberEditTaskListContentState
 import dev.sergiobelda.todometer.common.domain.model.TaskList
 
-@PreviewTest
-@PreviewLocales
-@PreviewLightDark
-@PreviewLandscape
-@Composable
-@PreviewWrapper(TodometerAppPreviewWrapper::class)
-fun EditTaskListContentPreview() {
-    EditTaskListContent(
-        uiState =
-            EditTaskListUIState(
-                taskList = taskListSample,
-            ),
-        contentState =
-            rememberEditTaskListContentState(
-                taskListName = taskListSample.name,
-            ),
-    )
-}
+class EditTaskListContentScreenshotTest {
+    @PreviewTest
+    @PreviewLocales
+    @PreviewLightDark
+    @PreviewLandscape
+    @Composable
+    @PreviewWrapper(TodometerAppPreviewWrapper::class)
+    fun EditTaskListContentPreview() {
+        EditTaskListContent(
+            uiState =
+                EditTaskListUIState(
+                    taskList = taskListSample,
+                ),
+            contentState =
+                rememberEditTaskListContentState(
+                    taskListName = taskListSample.name,
+                ),
+        )
+    }
 
-@PreviewTest
-@Preview
-@Composable
-@PreviewWrapper(TodometerAppPreviewWrapper::class)
-fun EditTaskListLoadingPreview() {
-    EditTaskListContent(
-        uiState =
-            EditTaskListUIState(
-                isLoading = true,
-            ),
-        contentState =
-            rememberEditTaskListContentState(
-                taskListName = "",
-            ),
-    )
+    @PreviewTest
+    @Preview
+    @Composable
+    @PreviewWrapper(TodometerAppPreviewWrapper::class)
+    fun EditTaskListLoadingPreview() {
+        EditTaskListContent(
+            uiState =
+                EditTaskListUIState(
+                    isLoading = true,
+                ),
+            contentState =
+                rememberEditTaskListContentState(
+                    taskListName = "",
+                ),
+        )
+    }
 }
 
 private val taskListSample =
