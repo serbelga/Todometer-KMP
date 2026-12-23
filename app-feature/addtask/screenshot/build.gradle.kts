@@ -28,8 +28,6 @@ android {
     kotlin {
         jvmToolchain(libs.versions.jdk.get().toInt())
     }
-
-    experimentalProperties["android.experimental.enableScreenshotTest"] = true
 }
 
 dependencies {
